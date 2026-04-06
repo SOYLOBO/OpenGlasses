@@ -1,11 +1,19 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta http-equiv="refresh" content="0;url=openglasses://">
 <title>OpenGlasses</title>
+<script>
+// Redirect Meta AI callback to the app's custom URL scheme
+var url = 'mwdat-884588371292231://' + window.location.search + window.location.hash;
+window.location.href = url;
+// Fallback to openglasses:// scheme
+setTimeout(function() {
+    window.location.href = 'openglasses://' + window.location.search + window.location.hash;
+}, 500);
+</script>
 </head>
 <body>
 <p>Redirecting to OpenGlasses app...</p>
-<p>If the app doesn't open, <a href="https://apps.apple.com">install OpenGlasses</a> first.</p>
+<p>If the app doesn't open, make sure OpenGlasses is installed on your iPhone.</p>
 </body>
 </html>
